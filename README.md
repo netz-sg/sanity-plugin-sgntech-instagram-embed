@@ -32,6 +32,8 @@ npm install sanity-plugin-sgntech-instagram-embed
 
 Requires Sanity Studio v5 or v6 and React 18 or 19.
 
+📦 On npm: [sanity-plugin-sgntech-instagram-embed](https://www.npmjs.com/package/sanity-plugin-sgntech-instagram-embed)
+
 ## Usage in the Studio
 
 Add the plugin and register the block in the Portable Text field it should be available in:
