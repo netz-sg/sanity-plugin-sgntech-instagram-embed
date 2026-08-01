@@ -179,4 +179,4 @@ for the local development loop.
 
 ## License
 
-[MIT](LICENSE) © v0netz
+[MIT](LICENSE) © SGNTech
