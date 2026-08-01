@@ -1,6 +1,6 @@
 {
   "name": "sanity-plugin-sgntech-instagram-embed",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Embed Instagram posts, reels and IGTV videos anywhere inside a Sanity Studio article — including a React renderer for the frontend.",
   "keywords": [
     "embed",
