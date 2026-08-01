@@ -3,25 +3,29 @@
   "version": "1.0.0",
   "description": "Embed Instagram posts, reels and IGTV videos anywhere inside a Sanity Studio article — including a React renderer for the frontend.",
   "keywords": [
-    "sanity",
-    "sanity-plugin",
-    "instagram",
     "embed",
+    "instagram",
+    "oembed",
     "portable-text",
-    "oembed"
+    "sanity",
+    "sanity-plugin"
   ],
   "homepage": "https://github.com/netz-sg/sanity-plugin-sgntech-instagram-embed#readme",
   "bugs": {
     "url": "https://github.com/netz-sg/sanity-plugin-sgntech-instagram-embed/issues"
   },
+  "license": "MIT",
+  "author": "v0netz <kontakt@lifad.world>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/netz-sg/sanity-plugin-sgntech-instagram-embed.git"
   },
-  "license": "MIT",
-  "author": "v0netz <kontakt@lifad.world>",
-  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
   "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "source": "./src/index.ts",
@@ -33,11 +37,6 @@
     },
     "./package.json": "./package.json"
   },
-  "types": "./dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
-  "browserslist": "extends @sanity/browserslist-config",
   "publishConfig": {
     "exports": {
       ".": {
@@ -81,6 +80,7 @@
     "react": "^18 || ^19",
     "sanity": "^5 || ^6.0.0-0"
   },
+  "browserslist": "extends @sanity/browserslist-config",
   "engines": {
     "node": ">=20.19 <22 || >=22.12"
   }
