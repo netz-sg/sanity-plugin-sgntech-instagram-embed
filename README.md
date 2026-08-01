@@ -1,6 +1,6 @@
 <!-- Social preview / OpenGraph image -->
 <p align="center">
-  <img src="./assets/og-image.png" alt="sanity-plugin-sgntech-instagram-embed — embed Instagram posts anywhere in your article" width="640" />
+  <img src="https://raw.githubusercontent.com/netz-sg/sanity-plugin-sgntech-instagram-embed/main/assets/og-image.png" alt="sanity-plugin-sgntech-instagram-embed — embed Instagram posts anywhere in your article" width="640" />
 </p>
 
 <h1 align="center">sanity-plugin-sgntech-instagram-embed</h1>
