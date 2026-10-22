@@ -1,4 +1,5 @@
-import {Box, Card, Code, Stack, Text, TextArea} from '@sanity/ui'
+import {Box, Card, Stack, Text, TextArea} from '@sanity/ui'
+import {Code} from '@sanity/ui/code'
 import {useCallback, type ChangeEvent} from 'react'
 import {set, type StringInputProps, unset} from 'sanity'
 
